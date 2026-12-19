@@ -1,0 +1,6 @@
+{
+  "name": "SnapProfit",
+  "description": "AI Receipt Scanner & Daily Profit Tracker with live voice logging, Urdu/English RTL support, analytics, and receipt photo extraction.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
